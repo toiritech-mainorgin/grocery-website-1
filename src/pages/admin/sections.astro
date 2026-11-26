@@ -1,0 +1,19 @@
+---
+import Admin from '../../layouts/Admin.astro';
+---
+<Admin title="Sections" active="sections" heading="Sections" headingKey="nav_sections" sub="Turn homepage sections on or off — save and the change applies on the storefront right away">
+  <div class="card panel" style="max-width:680px">
+    <div class="ph"><h3 data-i18n="sec_h">👁️ হোমপেজ সেকশন</h3></div>
+    <p class="sm mut" style="margin-bottom:16px" data-i18n="sec_intro">কোন সেকশন হোমপেজে দেখাবে তা এখান থেকে চালু/বন্ধ করুন — সেভ করলেই সাইটে সাথে সাথে চালু হবে।</p>
+    <div style="display:grid">
+      <div class="secrow"><div style="flex:1;min-width:0"><b data-i18n="sec_hero">হিরো ব্যানার</b><div class="mut sm">Hero slider</div></div><label class="switch"><input type="checkbox" id="sec_hero" checked><span class="track"></span></label></div>
+      <div class="secrow"><div style="flex:1;min-width:0"><b data-i18n="sec_categories">ক্যাটাগরি সেকশন</b><div class="mut sm">Featured Categories</div></div><label class="switch"><input type="checkbox" id="sec_categories" checked><span class="track"></span></label></div>
+      <div class="secrow"><div style="flex:1;min-width:0"><b data-i18n="sec_topselling">টপ সেলিং পণ্য</b><div class="mut sm">Top Selling Products</div></div><label class="switch"><input type="checkbox" id="sec_topselling" checked><span class="track"></span></label></div>
+      <div class="secrow"><div style="flex:1;min-width:0"><b data-i18n="sec_catsections">ক্যাটাগরি অনুযায়ী পণ্য</b><div class="mut sm">Category product sections</div></div><label class="switch"><input type="checkbox" id="sec_catsections" checked><span class="track"></span></label></div>
+      <div class="secrow"><div style="flex:1;min-width:0"><b data-i18n="sec_justforyou">Just For You — পণ্যের তালিকা</b><div class="mut sm">Just For You product grid</div></div><label class="switch"><input type="checkbox" id="sec_justforyou" checked><span class="track"></span></label></div>
+      <div class="secrow"><div style="flex:1;min-width:0"><b data-i18n="sec_testimonials">ক্রেতার মতামত</b><div class="mut sm">Testimonials</div></div><label class="switch"><input type="checkbox" id="sec_testimonials" checked><span class="track"></span></label></div>
+    </div>
+    <p class="msg" id="secMsg"></p>
+    <button class="btn big" id="secSave" type="button" style="margin-top:10px" data-i18n="btn_sec_save">সেকশন সেভ করুন</button>
+  </div>
+</Admin>

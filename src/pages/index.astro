@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Your Brand — Fresh Groceries, Delivered Daily" description="Fresh vegetables, fruits, fish, meat, dairy, rice, spices and daily essentials — 200+ grocery items with home delivery and cash on delivery.">
+  <!-- Hero slider + side banner -->
+  <section class="gbhero" id="heroSection">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-slider" id="heroSlider">
+          <div class="hslides" id="heroSlides"></div>
+          <button class="harrow prev" id="heroPrev" type="button" aria-label="Previous">‹</button>
+          <button class="harrow next" id="heroNext" type="button" aria-label="Next">›</button>
+          <div class="hdots" id="heroDots"></div>
+          <div class="hero-overlay" id="heroOverlay" hidden><h2 id="heroHeadline"></h2><a class="btn big hero-cta" id="heroCta" href="#products">Shop Now</a></div>
+        </div>
+        <a class="hero-side" href="#products" id="heroSide"><img id="heroSideImg" src="/img/demo/offer-banner.jpg" alt="Special offer"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories -->
+  <section class="blk" id="catSection" style="padding-top:38px">
+    <div class="wrap">
+      <h2 class="ctitle center" id="secTitleCat">Featured Categories</h2>
+      <div class="catcarousel">
+        <button class="catarrow" id="catPrev" type="button" aria-label="Previous categories"><svg viewBox="0 0 24 24"><path d="M14.5 5 7.5 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="catview"><div class="catrow" id="catGrid"></div></div>
+        <button class="catarrow" id="catNext" type="button" aria-label="Next categories"><svg viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Selling Products -->
+  <section class="blk" id="featSection" style="padding-top:6px">
+    <div class="wrap">
+      <h2 class="ctitle" id="secTitleTop">Top Selling Products</h2>
+      <div class="tgrid" id="topGrid"></div>
+    </div>
+  </section>
+
+
+  <!-- Products by category -->
+  <div id="catSections"></div>
+
+  <!-- Just For You -->
+  <section class="blk" id="products" style="padding-top:10px">
+    <div class="wrap">
+      <h2 class="ctitle" id="secTitleJfy">Just For You</h2>
+      <p class="mut" id="prodCount" style="text-align:center;margin-top:-8px"></p>
+      <div class="pgrid g5" id="prodGrid" style="margin-top:18px"></div>
+      <p class="mut" id="prodEmpty" hidden style="text-align:center;padding:30px 0">No products found matching your filters.</p>
+      <div style="text-align:center;margin-top:28px">
+        <button class="loadmore" id="loadMoreBtn" type="button">LOAD MORE</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="blk" id="reviewSection" style="padding-top:10px">
+    <div class="wrap">
+      <div class="rviewport" id="reviewViewport"><div class="rtrack" id="reviewGrid"></div></div>
+      <div class="rdots" id="reviewDots"></div>
+    </div>
+  </section>
+</Base>

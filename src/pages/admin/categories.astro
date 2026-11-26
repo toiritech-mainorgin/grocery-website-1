@@ -1,0 +1,49 @@
+---
+import Admin from '../../layouts/Admin.astro';
+---
+<Admin title="ক্যাটাগরি" active="categories" heading="ক্যাটাগরি" headingKey="nav_categories" sub="পণ্যের ধরন — হোমপেজের ক্যাটাগরি সেকশন ও ফিল্টারে দেখায়" subKey="sub_categories">
+  <button class="btn sm" slot="topactions" id="ctNewTop" type="button">+ New Category</button>
+  <p class="sm mut" style="margin:0 0 14px">Top menu bar: categories that don't fit the bar automatically move under a <b>More</b> dropdown on the storefront — you can add as many categories as you need, nothing gets cut off.</p>
+  <div id="ctBackdrop" class="adm-backdrop" hidden></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start" class="adm-2col">
+    <div class="card panel">
+      <div class="ph"><h3 data-i18n="cat_all">সব ক্যাটাগরি</h3><span class="chip2" id="ctCount">—</span></div>
+      <input class="inp" id="ctSearch" placeholder="Search categories…" style="margin-bottom:12px">
+      <div id="ctList" style="display:grid;gap:12px;grid-template-columns:minmax(0,1fr)"></div>
+    </div>
+    <div class="adm-colscroll">
+      <div class="card panel adm-sheet" id="ctFormPanel">
+        <div class="ph"><h3 id="ctFormTitle" data-i18n="cat_form_new">নতুন ক্যাটাগরি</h3><button class="adm-sheet-close" id="ctClose" type="button" aria-label="Close">✕</button></div>
+        <div class="field"><label for="ctName" data-i18n="label_cat_name">নাম *</label><input class="inp" id="ctName" placeholder="যেমন: ফ্যাশন"></div>
+        <div class="field"><label for="ctId" data-i18n="label_id">আইডি (ইংরেজি, খালি রাখলে অটো)</label><input class="inp mono" id="ctId" placeholder="যেমন: fashion"></div>
+        <div class="field" id="ctImageField"><label data-i18n="label_cat_image">ক্যাটাগরির ছবি</label>
+          <input type="hidden" id="ctImage">
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+            <img id="ctImagePrev" alt="" style="width:72px;height:54px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--soft)">
+            <label class="btn ghost sm" for="ctImageFile" style="cursor:pointer">Upload Image</label>
+            <input type="file" id="ctImageFile" accept="image/*" hidden>
+            <span class="sm mut" id="ctImageState"></span>
+          </div>
+        </div>
+        <label class="checkline"><input type="checkbox" id="ctActive" checked> <span data-i18n="check_active">সক্রিয়</span></label>
+        <p class="msg" id="ctMsg"></p>
+        <div style="display:flex;gap:10px;margin-top:12px">
+          <button class="btn" id="ctSave" type="button" data-i18n="btn_save">সেভ করুন</button>
+          <button class="btn ghost" id="ctCancel" type="button" data-i18n="btn_new_form">নতুন ফর্ম</button>
+        </div>
+      </div>
+      <div class="card panel" id="ctPickPanel" hidden>
+        <div class="ph"><h3 id="ctPickTitle">Add Products</h3><button class="adm-sheet-close" id="ctPickClose" type="button" aria-label="Close">✕</button></div>
+        <p class="sm mut" style="margin:0 0 12px">These are all the products from Inventory. Tick the ones that belong in this category and save — a ticked product is added to this category, and unticking a product removes it from this category. Products already in another category are dimmed and locked here — they cannot be ticked; to move one, first remove it from its own category. Product details and photos are managed in Inventory, not here.</p>
+        <input class="inp" id="ctPickSearch" placeholder="Search products…" style="margin-bottom:12px">
+        <div id="ctPickList" style="display:grid;gap:8px;max-height:440px;overflow:auto"></div>
+        <p class="msg" id="ctPickMsg"></p>
+        <div style="display:flex;gap:10px;margin-top:12px">
+          <button class="btn" id="ctPickSave" type="button">Save Products</button>
+          <button class="btn ghost" id="ctPickCancel" type="button">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>@media(max-width:900px){.adm-2col{grid-template-columns:minmax(0,1fr) !important}}</style>
+</Admin>

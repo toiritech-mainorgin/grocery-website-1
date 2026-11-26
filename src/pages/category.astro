@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Category">
+  <section class="blk catpage" id="catPage">
+    <div class="wrap">
+      <nav class="crumbs" id="catCrumbs"></nav>
+      <h1 class="cattitle" id="catTitle">Category</h1>
+      <div class="catlayout">
+        <aside class="catside" id="catSide">
+          <button class="catside-x" id="catSideClose" type="button" aria-label="Close filters">✕</button>
+          <div class="sideblk">
+            <h4>Filter By Category</h4>
+            <div id="sideCats"></div>
+          </div>
+          <div class="sideblk">
+            <h4>Price</h4>
+            <div class="pricerow">
+              <input id="priceMin" type="number" min="0" placeholder="Min">
+              <span>–</span>
+              <input id="priceMax" type="number" min="0" placeholder="Max">
+              <button class="btn sm" id="priceGo" type="button">Go</button>
+            </div>
+          </div>
+          <div class="sideblk">
+            <h4>Product Flag</h4>
+            <label class="chk"><input type="checkbox" id="flagBest"> Best Selling</label>
+            <label class="chk"><input type="checkbox" id="flagSale"> On Sale</label>
+          </div>
+          <button class="clearf" id="clearFilters" type="button" hidden>Clear all filters</button>
+        </aside>
+        <div class="catmain">
+          <div class="cattools">
+            <button class="filterbtn" id="filterBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h13" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="16" cy="7" r="2.2" fill="currentColor"/><circle cx="10" cy="12" r="2.2" fill="currentColor"/><circle cx="19" cy="17" r="2.2" fill="currentColor"/></svg> Filters</button>
+            <span class="showres" id="showRes"></span>
+            <span class="tools-right">
+              <label>Sort By: <select id="sortSel"><option value="default">Default Sorting</option><option value="latest">Sort by Latest</option><option value="oldest">Sort by Oldest</option><option value="price-asc">Price Low to High</option><option value="price-desc">Price High to Low</option></select></label>
+              <label>Show <select id="showSel"><option value="16">16</option><option value="20">20</option><option value="24">24</option><option value="36">36</option></select></label>
+            </span>
+          </div>
+          <div class="pgrid catgrid" id="catGrid"></div>
+          <p class="empty" id="catEmpty" hidden>No products found with these filters. <button class="clearf2" id="clearFilters2" type="button">Clear filters</button></p>
+          <button class="loadmore" id="catMore" type="button" style="display:none">LOAD MORE</button>
+        </div>
+      </div>
+    </div>
+    <div class="catscrim" id="catScrim"></div>
+  </section>
+</Base>
