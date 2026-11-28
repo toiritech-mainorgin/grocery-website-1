@@ -46,19 +46,20 @@ import * as r43 from './functions/api/admin/stats';
 import * as r44 from './functions/api/customer/me';
 import * as r45 from './functions/api/admin/font';
 import * as r46 from './functions/api/admin/logo';
-import * as r47 from './functions/api/admin/me';
-import * as r48 from './functions/api/product-video';
-import * as r49 from './functions/api/site-config';
-import * as r50 from './functions/api/media/[id]';
-import * as r51 from './functions/api/products';
-import * as r52 from './functions/api/favicon';
-import * as r53 from './functions/api/reviews';
-import * as r54 from './functions/api/orders';
-import * as r55 from './functions/api/setup';
-import * as r56 from './functions/api/font';
-import * as r57 from './functions/api/logo';
-import * as r58 from './functions/sitemap.xml';
-import * as r59 from './functions/robots.txt';
+import * as r47 from './functions/api/feed/meta';
+import * as r48 from './functions/api/admin/me';
+import * as r49 from './functions/api/product-video';
+import * as r50 from './functions/api/site-config';
+import * as r51 from './functions/api/media/[id]';
+import * as r52 from './functions/api/products';
+import * as r53 from './functions/api/favicon';
+import * as r54 from './functions/api/reviews';
+import * as r55 from './functions/api/orders';
+import * as r56 from './functions/api/setup';
+import * as r57 from './functions/api/font';
+import * as r58 from './functions/api/logo';
+import * as r59 from './functions/sitemap.xml';
+import * as r60 from './functions/robots.txt';
 
 export const routes = [
   { pattern: "/api/admin/categories/:id/products", keys: ["id"], regex: new RegExp("^/api/admin/categories/([^/]+)/products/?$"), mod: r0 },
@@ -108,17 +109,18 @@ export const routes = [
   { pattern: "/api/customer/me", keys: [], regex: new RegExp("^/api/customer/me/?$"), mod: r44 },
   { pattern: "/api/admin/font", keys: [], regex: new RegExp("^/api/admin/font/?$"), mod: r45 },
   { pattern: "/api/admin/logo", keys: [], regex: new RegExp("^/api/admin/logo/?$"), mod: r46 },
-  { pattern: "/api/admin/me", keys: [], regex: new RegExp("^/api/admin/me/?$"), mod: r47 },
-  { pattern: "/api/product-video", keys: [], regex: new RegExp("^/api/product-video/?$"), mod: r48 },
-  { pattern: "/api/site-config", keys: [], regex: new RegExp("^/api/site-config/?$"), mod: r49 },
-  { pattern: "/api/media/:id", keys: ["id"], regex: new RegExp("^/api/media/([^/]+)/?$"), mod: r50 },
-  { pattern: "/api/products", keys: [], regex: new RegExp("^/api/products/?$"), mod: r51 },
-  { pattern: "/api/favicon", keys: [], regex: new RegExp("^/api/favicon/?$"), mod: r52 },
-  { pattern: "/api/reviews", keys: [], regex: new RegExp("^/api/reviews/?$"), mod: r53 },
-  { pattern: "/api/orders", keys: [], regex: new RegExp("^/api/orders/?$"), mod: r54 },
-  { pattern: "/api/setup", keys: [], regex: new RegExp("^/api/setup/?$"), mod: r55 },
-  { pattern: "/api/font", keys: [], regex: new RegExp("^/api/font/?$"), mod: r56 },
-  { pattern: "/api/logo", keys: [], regex: new RegExp("^/api/logo/?$"), mod: r57 },
-  { pattern: "/sitemap.xml", keys: [], regex: new RegExp("^/sitemap\\.xml/?$"), mod: r58 },
-  { pattern: "/robots.txt", keys: [], regex: new RegExp("^/robots\\.txt/?$"), mod: r59 },
+  { pattern: "/api/feed/meta", keys: [], regex: new RegExp("^/api/feed/meta/?$"), mod: r47 },
+  { pattern: "/api/admin/me", keys: [], regex: new RegExp("^/api/admin/me/?$"), mod: r48 },
+  { pattern: "/api/product-video", keys: [], regex: new RegExp("^/api/product-video/?$"), mod: r49 },
+  { pattern: "/api/site-config", keys: [], regex: new RegExp("^/api/site-config/?$"), mod: r50 },
+  { pattern: "/api/media/:id", keys: ["id"], regex: new RegExp("^/api/media/([^/]+)/?$"), mod: r51 },
+  { pattern: "/api/products", keys: [], regex: new RegExp("^/api/products/?$"), mod: r52 },
+  { pattern: "/api/favicon", keys: [], regex: new RegExp("^/api/favicon/?$"), mod: r53 },
+  { pattern: "/api/reviews", keys: [], regex: new RegExp("^/api/reviews/?$"), mod: r54 },
+  { pattern: "/api/orders", keys: [], regex: new RegExp("^/api/orders/?$"), mod: r55 },
+  { pattern: "/api/setup", keys: [], regex: new RegExp("^/api/setup/?$"), mod: r56 },
+  { pattern: "/api/font", keys: [], regex: new RegExp("^/api/font/?$"), mod: r57 },
+  { pattern: "/api/logo", keys: [], regex: new RegExp("^/api/logo/?$"), mod: r58 },
+  { pattern: "/sitemap.xml", keys: [], regex: new RegExp("^/sitemap\\.xml/?$"), mod: r59 },
+  { pattern: "/robots.txt", keys: [], regex: new RegExp("^/robots\\.txt/?$"), mod: r60 },
 ];
